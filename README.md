@@ -13,18 +13,23 @@
 </p>
 
 <p align="center">
-  <a href="https://pengyu-jing.github.io/"><img src="docs/screenshot.jpg" alt="pengyu-jing.github.io" width="90%"></a>
-  <br><sub>pengyu-jing.github.io</sub>
+  <a href="https://pengyu-jing.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
+      <img src="docs/screenshot-light.png" alt="pengyu-jing.github.io" width="92%">
+    </picture>
+  </a>
 </p>
 
-<table>
-<tr>
-<td align="center" width="25%"><a href="assets/rarm-figure.png"><img src="assets/rarm-figure.png" alt="RARM" width="100%"></a><br><sub>RARM</sub></td>
-<td align="center" width="25%"><a href="assets/cloth-figure.png"><img src="assets/cloth-figure.png" alt="Simulator-in-the-loop cloth" width="100%"></a><br><sub>Simulator-in-the-loop cloth</sub></td>
-<td align="center" width="25%"><a href="assets/diaggen-figure.png"><img src="assets/diaggen-figure.png" alt="DiagGen" width="100%"></a><br><sub>DiagGen</sub></td>
-<td align="center" width="25%"><a href="assets/real2sim-figure.png"><img src="assets/real2sim-figure.png" alt="Agentic Real2Sim" width="100%"></a><br><sub>Agentic Real2Sim</sub></td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://rarm-robotics.github.io/"><img src="docs/paper_rarm.png" width="48%" alt="RARM: Confidence-Gated Progress Reward Modeling for RL in Manipulation (CoRL 2026)"></a>
+  <a href="https://anonymous-clothmani.github.io/"><img src="docs/paper_cloth.png" width="48%" alt="Enabling Robust Cloth Manipulation via Inference-Time Simulator-in-the-Loop Refinement (CoRL 2026)"></a>
+</p>
+
+<p align="center">
+  <a href="https://diaggen.github.io/"><img src="docs/paper_diaggen.png" width="48%" alt="DiagGen: Agentic Generation of Deformable Assets with Sim-based Diagnostics for Robotic Simulation (arXiv 2026)"></a>
+  <a href="https://agentic-real2sim.github.io/"><img src="docs/paper_real2sim.png" width="48%" alt="Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents (arXiv 2026)"></a>
+</p>
 
 A lightweight, dependency-free academic personal website inspired by the structure of Tairan He's homepage.
 
